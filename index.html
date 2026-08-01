@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tr Market</title>
+  <!-- css link -->
+  <link rel="stylesheet" href="style .css">
+  <!-- tailwindcss -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            bitcount: ['"Bitcount Grid Double"', 'sans-serif'],
+            poppins: ['Poppins', 'sans-serif'],
+            playwrite: ['"Playwrite GB S"', 'cursive'],
+            edu: ['"Edu VIC WA NT Hand"', 'cursive'],
+            griffy: ['Griffy', 'cursive'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Playwrite+GB+S:wght@100..400&family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Griffy&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+  <nav class="sticky top-0 z-50">
+    <div class="navbar bg-base-100 shadow-lg px-4">
+
+      <!-- Left -->
+      <div class="navbar-start">
+
+        <!-- Mobile Menu -->
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+            </svg>
+          </div>
+
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-10 mt-3 w-56 p-2 shadow">
+            <li><a href="">Home</a></li>
+            <li><a href="players">Players</a></li>
+            <li><a>Transfer Market</a></li>
+            <li><a>Clubs</a></li>
+            <li><a>Contact</a></li>
+            <li class="bg-gradient-to-r rounded-xl from-violet-600 to-blue-500 "><a href="Login.html ">Login</a></li>
+          </ul>
+        </div>
+
+        <!-- Logo -->
+        <a class="text-2xl font-bold text-primary">
+          <span class="text-blue-400 text-4xl font-griffy">Tr</span> Market
+        </a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-semibold">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#players">Players</a></li>
+          <li><a href="#tr.html">Transfer Market</a></li>
+          <li><a href="#clubs">Clubs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Right -->
+      <div class="navbar-end gap-2">
+
+        <!-- Search -->
+        <input type="text" placeholder="Search" class="input input-bordered input-sm hidden md:block w-40" />
+
+        <!-- Dark Mode -->
+        <label class="swap swap-rotate">
+
+          <input type="checkbox" id="theme-toggle">
+
+          <!-- Sun -->
+          <svg class="swap-off h-6 w-6 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path
+              d="M5.64 17.66L4.22 19.07L2.81 17.66L4.22 16.24L5.64 17.66ZM11 1H13V4H11V1ZM12 6A6 6 0 1018 12A6 6 0 0012 6Z" />
+          </svg>
+
+          <!-- Moon -->
+          <svg class="swap-on h-6 w-6 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M21.64 13A9 9 0 0111 2.36A9 9 0 1021.64 13Z" />
+          </svg>
+
+        </label>
+
+        <!-- Login -->
+        <a href="Login.html"><button
+            class="btn btn-primary btn-sm hidden md:flex bg-gradient-to-r rounded-xl from-violet-600 to-blue-500">
+            Login
+          </button></a>
+
+      </div>
+
+    </div>
+
+  </nav section>
+
+  <!-- hero section   -->
+  <section id="home" class="hero min-h-screen bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900">
+    <div class="hero-content flex-col lg:flex-row-reverse max-w-7xl">
+
+      <!-- Right Image -->
+      <div class="lg:w-1/2">
+        <img src="img/clker-free-vector-images-football-310091_1920.png" class=" w-74 max-w-lg drop-shadow-2xl"
+          alt="Football Player">
+      </div>
+
+      <!-- Left Content -->
+      <div class="lg:w-1/2 text-white">
+        <span class="badge badge-primary mb-4 px-4 py-3 font-edu">
+          ⚽ Football Transfer Marketplace
+        </span>
+
+        <h1 class="font-griffy text-6xl lg:text-7xl text-white animate-pulse">
+          Welcome to
+          <span class="bg-gradient-to-r from-violet-400 to-cyan-400 bg-clip-text text-transparent">
+            TRMarket
+          </span>
+        </h1>
+
+        <p class="py-6 text-lg text-gray-300 max-w-xl ">
+          Buy, sell and discover professional football players.
+          Connect clubs, agents and talents in one modern transfer marketplace.
+        </p>
+
+        <div class="flex gap-4">
+          <button class="btn btn-outline btn-info">
+            Explore Players
+          </button>
+
+          <button class="btn btn-outline btn-info">
+            Transfer Market
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- stat section  -->
+
+  <div class="flex justify-center items-center w-full px-4 mt-10">
+
+    <div class="stats stats-vertical lg:stats-horizontal
+  w-full max-w-6xl
+  bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900
+  text-white
+  rounded-2xl
+  shadow-2xl
+  transition-all duration-500">
+      <!-- Total Likes -->
+      <div class="stat">
+        <div class="stat-figure text-cyan-400">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+            class="inline-block h-8 w-8 stroke-current">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+          </svg>
+        </div>
+
+        <div class="stat-title text-gray-300">Players</div>
+        <div class="stat-value text-cyan-400 font-edu">25.6K</div>
+        <div class="stat-desc text-gray-400">21% more than last month</div>
+      </div>
+
+      <!-- Page Views -->
+      <div class="stat">
+        <div class="stat-figure text-violet-400">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+            class="inline-block h-8 w-8 stroke-current">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+        </div>
+
+        <div class="stat-title text-gray-300">Clubs</div>
+        <div class="stat-value text-violet-400 font-edu">500+</div>
+        <div class="stat-desc text-gray-400">21% more than last month</div>
+      </div>
+
+      <!-- Tasks -->
+      <div class="stat">
+        <div class="stat-figure">
+          <div class="avatar online">
+            <div class="w-16  rounded-full ring ring-cyan-400 ring-offset-2 ring-offset-transparent">
+              <img src="players/download (6).jpeg" alt="">
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-value text-white-400 font-edu">Transfers</div>
+        <div class="stat-title text-gray-300 ">2K+</div>
+        <div class="stat-desc text-gray-400">31 tasks remaining</div>
+      </div>
+
+
+
+    </div>
+  </div>
+  </div>
+
+
+  <!-- Browse By Position -->
+
+  <section id="players" class=" bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900 py-20 ">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <!-- Heading -->
+      <div class="text-center mb-12">
+        <h2
+          class="text-4xl md:text-5xl   font-bitcount bg-gradient-to-r from-violet-700 to-cyan-300 bg-clip-text text-transparent">
+          Browse By Position
+        </h2>
+        <p class="text-slate-400 mt-3 font-edu">
+          Discover football players by their playing position.
+        </p>
+      </div>
+
+      <!-- Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- Goalkeeper -->
+        <div
+          class="rounded-3xl border border-slate-700  p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)]">
+
+          <div class="text-6xl mb-5">🧤</div>
+
+          <h3 class="text-2xl font-bold text-white">
+            Goalkeepers
+          </h3>
+
+          <p class="text-slate-400 mt-3">
+            Last line of defence with incredible reflexes.
+          </p>
+
+
+          <a href="players.html#goal"
+            class="inline-block mt-6 px-6 py-3 rounded-xl bg-gradient-to-r from-violet-600 to-blue-500 text-white font-semibold hover:scale-105 transition">
+            Explore
+          </a>
+
+        </div>
+
+        <!-- Defenders -->
+        <div
+          class="rounded-3xl border border-slate-700  p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)]">
+
+          <div class="text-6xl mb-5">🛡️</div>
+
+          <h3 class="text-2xl font-bold text-white">
+            Defenders
+          </h3>
+
+          <p class="text-slate-400 mt-3">
+            Strong centre-backs and reliable full-backs.
+          </p>
+
+          <a href="players.html#defens"
+            class="inline-block mt-6 px-6 py-3 rounded-xl bg-gradient-to-r from-violet-600 to-blue-500 text-white font-semibold hover:scale-105 transition">
+            Explore
+          </a>
+        </div>
+
+        <!-- Midfielders -->
+        <div
+          class="rounded-3xl border border-slate-700 p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)]">
+
+          <div class="text-6xl mb-5">⚽</div>
+
+          <h3 class="text-2xl font-bold text-white">
+            Midfielders
+          </h3>
+
+          <p class="text-slate-400 mt-3">
+            Creative playmakers controlling the game.
+          </p>
+
+          <a href="players.html#mid"
+            class="inline-block mt-6 px-6 py-3 rounded-xl bg-gradient-to-r from-violet-600 to-blue-500 text-white font-semibold hover:scale-105 transition">
+            Explore
+          </a>
+        </div>
+
+        <!-- Forwards -->
+        <div
+          class="rounded-3xl border border-slate-700  p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)]">
+
+          <div class="text-6xl mb-5">🎯</div>
+
+          <h3 class="text-2xl font-bold text-white">
+            Forwards
+          </h3>
+
+          <p class="text-slate-400 mt-3">
+            Clinical finishers and exciting goal scorers.
+          </p>
+
+           <a href="players.html#for"
+            class="inline-block mt-6 px-6 py-3 rounded-xl bg-gradient-to-r from-violet-600 to-blue-500 text-white font-semibold hover:scale-105 transition">
+            Explore
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Top Clubs Section -->
+
+  <section id="clubs" class="bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900 py-16">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <!-- Heading -->
+      <div class="text-center mb-12">
+        <h2 class="text-5xl font-bitcount text-white">
+          Top <span class="text-violet-500">Clubs</span>
+        </h2>
+        <p class="text-slate-400 mt-3">
+          Discover the biggest football clubs in the world.
+        </p>
+      </div>
+
+      <!-- Clubs Grid -->
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+        <!-- Club Card -->
+        <div
+          class="rounded-3xl hover:bg-slate-900 border border-slate-700 p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:scale-105 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)]">
+
+          <img src="logo/r.jpeg" class="w-24 h-24 mx-auto object-contain mb-5">
+
+          <h3 class="text-2xl font-bold text-white">
+            Real Madrid
+          </h3>
+
+          <p class="text-slate-400 mt-2">
+            La Liga • Spain
+          </p>
+
+          <button
+            class="mt-6 w-full rounded-xl hover:bg-gradient-to-r from-violet-600 to-blue-500 py-3 font-semibold text-white hover:opacity-90 transition">
+            View Club
+          </button>
+
+        </div>
+
+        <!-- Barcelona -->
+        <div
+          class="rounded-3xl hover:bg-slate-900 border border-slate-700 p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:scale-105 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)]">
+
+          <img
+            src="logo/Hasil Penelusuran Gambar Google untuk https___pngdownload_io_wp-content_uploads_2023_12_FC-Barcelona-Logo-Iconic-Football-Club-Emblem-PNG-Transparent-Symbol-of-Passion-and-Excellence-jpg.webp"
+            class="w-24 h-24 mx-auto object-contain mb-5">
+
+          <h3 class="text-2xl font-bold text-white">
+            Barcelona
+          </h3>
+
+          <p class="text-slate-400 mt-2">
+            La Liga • Spain
+          </p>
+
+          <button
+            class="mt-6 w-full rounded-xl hover:bg-gradient-to-r from-violet-600 to-blue-500 py-3 font-semibold text-white hover:opacity-90 transition">
+            View Club
+          </button>
+
+        </div>
+
+        <!-- Manchester City -->
+        <div
+          class="rounded-3xl hover:bg-slate-900 border border-slate-700 p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:scale-105 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)]">
+
+          <img
+            src="logo/Tải miễn phí Logo Câu Lạc Bộ Bóng đá Tròn Màu Vàng Cổ điển Công cụ đồ họa _ AI chuyên nghiệp - Pikbest.jpeg"
+            class="w-24 h-24 mx-auto object-contain mb-5">
+
+          <h3 class="text-2xl font-bold text-white">
+            Man City
+          </h3>
+
+          <p class="text-slate-400 mt-2">
+            Premier League • England
+          </p>
+
+          <button
+            class="mt-6 w-full rounded-xl hover:bg-gradient-to-r from-violet-600 to-blue-500 py-3 font-semibold text-white hover:opacity-90 transition">
+            View Club
+          </button>
+
+        </div>
+
+        <!-- Bayern Munich -->
+        <div
+          class="rounded-3xl  border border-slate-700 p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:scale-105 hover:border-violet-500 hover:bg-slate-900 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)]">
+
+          <img src="logo/Design Your Own Circle Football Logo Online!.jpeg"
+            class="w-24 h-24 mx-auto object-contain mb-5">
+
+          <h3 class="text-2xl font-bold text-white">
+            Bayern Munich
+          </h3>
+
+          <p class="text-slate-400 mt-2">
+            Bundesliga • Germany
+          </p>
+
+          <button
+            class="mt-6 w-full rounded-xl hover:bg-gradient-to-r from-violet-600 to-blue-500 py-3 font-semibold text-white hover:opacity-90 transition">
+            View Club
+          </button>
+
+        </div>
+        <!-- liverpool -->
+        <div
+          class="rounded-3xl hover:bg-slate-900 border border-slate-700 p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:scale-105 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)]">
+
+          <img src="logo/4081455908035043.jpeg" class="w-24 h-24 mx-auto object-contain mb-5">
+
+          <h3 class="text-2xl font-bold text-white">
+            Liverpool
+          </h3>
+
+          <p class="text-slate-400 mt-2">
+            La Liga • Spain
+          </p>
+
+          <button
+            class="mt-6 w-full rounded-xl hover:bg-gradient-to-r from-violet-600 to-blue-500 py-3 font-semibold text-white hover:opacity-90 transition">
+            View Club
+          </button>
+
+        </div>
+        <!-- arsenal  -->
+        <div
+          class="rounded-3xl hover:bg-slate-900 border border-slate-700 p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:scale-105 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)]">
+
+          <img src="logo/Sporting Clube de Portugal.jpeg" class="w-24 h-24 mx-auto object-contain mb-5">
+
+          <h3 class="text-2xl font-bold text-white">
+            Arsenal
+          </h3>
+
+          <p class="text-slate-400 mt-2">
+            La Liga • Paris
+          </p>
+
+          <button
+            class="mt-6 w-full rounded-xl hover:bg-gradient-to-r from-violet-600 to-blue-500 py-3 font-semibold text-white hover:opacity-90 transition">
+            View Club
+          </button>
+
+        </div>
+        <!-- Chelsea  -->
+        <div
+          class="rounded-3xl hover:bg-slate-900 border border-slate-700 p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:scale-105 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)]">
+
+          <img src="logo/597360338118047105.jpeg" class="w-24 h-24 mx-auto object-contain mb-5">
+
+          <h3 class="text-2xl font-bold text-white">
+            Chelsea
+          </h3>
+
+          <p class="text-slate-400 mt-2">
+            La Liga • Spain
+          </p>
+
+          <button
+            class="mt-6 w-full rounded-xl  hover:bg-gradient-to-r from-violet-600 to-blue-500 py-3 font-semibold text-white hover:opacity-90 transition">
+            View Club
+          </button>
+
+        </div>
+        <!-- city  -->
+        <div
+          class="rounded-3xl hover:bg-slate-900 border border-slate-700 p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:scale-105 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)]">
+
+          <img src="logo/Esporte Clube Bahia Football Logo Png Png - Free PNG Images ID 34311 _ TopPNG.jpeg"
+            class="w-24 h-24 mx-auto object-contain mb-5">
+
+          <h3 class="text-2xl font-bold text-white">
+            City
+          </h3>
+
+          <p class="text-slate-400 mt-2">
+            La Liga • Paris
+          </p>
+
+          <button
+            class="mt-6 w-full rounded-xl  hover:bg-gradient-to-r from-violet-600 to-blue-500 py-3 font-semibold text-white hover:opacity-90 transition">
+            View Club
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Latest Transfers Section -->
+  <a href="">
+
+    <section class="bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900 py-16">
+      <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Heading -->
+        <div class="text-center mb-12">
+          <h2 class="text-5xl font-bitcount text-white">
+            Latest <span class="text-violet-500">Transfers</span>
+          </h2>
+          <p class="text-slate-400 mt-3 font-edu">
+            Stay updated with the newest player transfers.
+          </p>
+        </div>
+
+        <!-- Cards -->
+        <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+          <!-- Transfer Card -->
+          <div
+            class=" rounded-3xl border border-slate-700 p-6 hover:-translate-y-2 hover:border-violet-500 transition-all duration-300">
+
+            <div class="flex items-center gap-4">
+              <img src="players/download (2).jpeg" class="w-20 h-20 rounded-full object-cover">
+
+              <div>
+                <h3 class="text-white text-2xl font-playwrite">
+                  Vinicius Junior
+                </h3>
+                <p class="text-slate-400">Forward</p>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between mt-6">
+
+              <div class="text-center">
+                <img src="logo/258042253641256060.jpeg" class="w-12 h-12 mx-auto">
+                <p class="text-slate-400 text-sm mt-2">
+                  PSG
+                </p>
+              </div>
+
+              <span class="text-3xl text-violet-500">→</span>
+
+              <div class="text-center">
+                <img src="logo/37154765671926894.jpeg" class="w-12 h-12 mx-auto">
+                <p class="text-slate-400 text-sm mt-2">
+                  Real Madrid
+                </p>
+              </div>
+
+            </div>
+
+            <div class="mt-6 flex justify-between">
+              <span class="text-green-400 font-semibold">€200M</span>
+              <button class="bg-violet-600 px-4 py-2 rounded-lg text-white hover:bg-violet-700">
+                Details
+              </button>
+            </div>
+
+          </div>
+          <!-- 2 -->
+          <div
+            class=" rounded-3xl border border-slate-700 p-6 hover:-translate-y-2 hover:border-violet-500 transition-all duration-300">
+
+            <div class="flex items-center gap-4">
+              <img src="players/download (6).jpeg" class="w-20 h-20 rounded-full object-cover">
+
+              <div>
+                <h3 class="text-white text-2xl font-playwrite">
+                  Kylian Mbappé
+                </h3>
+                <p class="text-slate-400">Forward</p>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between mt-6">
+
+              <div class="text-center">
+                <img src="logo/4081455908035043.jpeg" class="w-12 h-12 mx-auto">
+                <p class="text-slate-400 text-sm mt-2">
+                  PSG
+                </p>
+              </div>
+
+              <span class="text-3xl text-violet-500">→</span>
+
+              <div class="text-center">
+                <img src="logo/4433299627055971.jpeg" class="w-12 h-12 mx-auto">
+                <p class="text-slate-400 text-sm mt-2">
+                  Real Madrid
+                </p>
+              </div>
+
+            </div>
+
+            <div class="mt-6 flex justify-between">
+              <span class="text-green-400 font-semibold">€80M</span>
+              <button class="bg-violet-600 px-4 py-2 rounded-lg text-white hover:bg-violet-700">
+                Details
+              </button>
+            </div>
+
+          </div>
+          <!-- 3 -->
+          <div
+            class=" rounded-3xl border border-slate-700 p-6 hover:-translate-y-2 hover:border-violet-500 transition-all duration-300">
+
+            <div class="flex items-center gap-4">
+              <img src="players/download (3).jpeg" class="w-20 h-20 rounded-full object-cover">
+
+              <div>
+                <h3 class="text-white text-2xl font-playwrite">
+                  Harry kane
+                </h3>
+                <p class="text-slate-400">Forward</p>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between mt-6">
+
+              <div class="text-center">
+                <img src="logo/Al Hilal SFC logo PNG, vector files free download - Brandlogos_net.jpeg"
+                  class="w-12 h-12 mx-auto">
+                <p class="text-slate-400 text-sm mt-2">
+                  PSG
+                </p>
+              </div>
+
+              <span class="text-3xl text-violet-500">→</span>
+
+              <div class="text-center">
+                <img src="logo/Design Your Own Circle Football Logo Online!.jpeg" class="w-12 h-12 mx-auto">
+                <p class="text-slate-400 text-sm mt-2">
+                  Real Madrid
+                </p>
+              </div>
+
+            </div>
+
+            <div class="mt-6 flex justify-between">
+              <span class="text-green-400 font-semibold">€180M</span>
+              <button class="bg-violet-600 px-4 py-2 rounded-lg text-white hover:bg-violet-700">
+                Details
+              </button>
+            </div>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+  </a>
+
+  <!-- Top Scorers -->
+
+  <section id="TOP" class="bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900 py-16">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="text-center mb-12">
+        <h2 class="text-5xl font-bitcount text-white">
+          Top <span class="text-violet-500">Scorers</span>
+        </h2>
+        <p class="text-slate-400 mt-3 font-edu">
+          Leading goal scorers this season.
+        </p>
+      </div>
+
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+        <div
+          class="bg-slate-900 border border-slate-700 rounded-3xl p-6 text-center hover:-translate-y-2 hover:border-violet-500 transition-all duration-300">
+          <img src="players/Olimpiadas.jpeg" class="w-24 h-24 rounded-full mx-auto object-cover">
+          <h3 class="text-white text-xl font-bold mt-4">Erling Haaland</h3>
+          <p class="text-slate-400">Manchester City</p>
+          <p class="text-violet-400 text-2xl font-bold mt-3">236 Goals</p>
+        </div>
+
+        <!-- 1 -->
+        <div
+          class="bg-slate-900 border border-slate-700 rounded-3xl p-6 text-center hover:-translate-y-2 hover:border-violet-500 transition-all duration-300">
+          <img src="players/Menino com uniforme do Cruzeiro.jpeg" class="w-24 h-24 rounded-full mx-auto object-cover">
+          <h3 class="text-white text-xl font-bold mt-4">Salah</h3>
+          <p class="text-slate-400">Arsonal</p>
+          <p class="text-violet-400 text-2xl font-bold mt-3">136 Goals</p>
+        </div>
+        <!-- 2 -->
+        <div
+          class="bg-slate-900 border border-slate-700 rounded-3xl p-6 text-center hover:-translate-y-2 hover:border-violet-500 transition-all duration-300">
+          <img src="players/download.jpeg" class="w-24 h-24 rounded-full mx-auto object-cover">
+          <h3 class="text-white text-xl font-bold mt-4"> Haaland</h3>
+          <p class="text-slate-400">Manchester City</p>
+          <p class="text-violet-400 text-2xl font-bold mt-3">126 Goals</p>
+        </div>
+        <!-- 3 -->
+        <div
+          class="bg-slate-900 border border-slate-700 rounded-3xl p-6 text-center hover:-translate-y-2 hover:border-violet-500 transition-all duration-300">
+          <img src="players/download (5).jpeg" class="w-24 h-24 rounded-full mx-auto object-cover">
+          <h3 class="text-white text-xl font-bold mt-4">Harry kan</h3>
+          <p class="text-slate-400">Barcelona</p>
+          <p class="text-violet-400 text-2xl font-bold mt-3">30 Goals</p>
+        </div>
+        <!-- 4 -->
+
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Football News Section -->
+  <section id="news" class="bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900 py-16">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <!-- Heading -->
+      <div class="flex items-center justify-between mb-8">
+        <h2 class="text-5xl font-bitcount text-white">
+          📰 Football <span class="text-violet-600">bitcount</span>
+        </h2>
+
+        <a href="#" class="text-violet-400 hover:text-violet-300 font-edu">
+          View All →
+        </a>
+      </div>
+
+      <!-- News Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- News Card -->
+        <div
+          class=" rounded-2xl overflow-hidden border border-slate-700 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)] transition">
+
+          <img src="group photo/Players of Manchester United pose for a team photograph prior to the___.jpeg"
+            class="w-full h-52 object-cover" alt="Football News">
+
+          <div class="p-5">
+            <span class="text-sm text-violet-400">Transfer News</span>
+
+            <h3 class="text-xl font-semibold text-white mt-2">
+              Liverpool Close to Signing New Star
+            </h3>
+
+            <p class="text-gray-400 text-sm mt-3">
+              Liverpool are reportedly close to completing another major summer signing...
+            </p>
+
+            <button class="mt-5 px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white">
+              <a href="https://www.liverpoolfc.com/">Read More</a>
+            </button>
+          </div>
+
+        </div>
+        <!-- 1 -->
+        <div
+          class=" rounded-2xl overflow-hidden border border-slate-700 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)] transition">
+
+          <img src="group photo/Top 5 FIFA 2026 World Cup Favorites, Odds, Expert___.jpeg"
+            class="w-full h-52 object-cover" alt="Football News">
+
+          <div class="p-5">
+            <span class="text-sm text-violet-400">FIFA News</span>
+
+            <h3 class="text-xl font-semibold text-white mt-2">
+              FIFA Close to Signing New Star
+            </h3>
+
+            <p class="text-gray-400 text-sm mt-3">
+              FIFA are reportedly close to completing another major summer signing...
+            </p>
+
+            <button class="mt-5 px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white">
+              <a href="https://www.sofascore.com/football/rankings/fifa">Read More</a>
+            </button>
+          </div>
+
+        </div>
+        <!-- 3 -->
+        <div
+          class=" rounded-2xl overflow-hidden border border-slate-700 hover:border-violet-500 hover:shadow-[0_20px_50px_rgba(139,92,246,0.35)] transition">
+
+          <img src="group photo/Bangladeshi football team 🇧🇩 (1).jpeg" class="w-full h-52 object-cover"
+            alt="Football News">
+
+          <div class="p-5">
+            <span class="text-sm text-violet-400">Bangladesh News</span>
+
+            <h3 class="text-xl font-semibold text-white mt-2">
+              Bangladesh Close to Signing New Star
+            </h3>
+
+            <p class="text-gray-400 text-sm mt-3">
+              Bangladesh are reportedly close to completing another major summer signing...
+            </p>
+
+            <button class="mt-5 px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white">
+              <a href="https://www.sofascore.com/football/team/bangladesh/6080">Read More</a>
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <!-- ================= FOOTER ================= -->
+  <footer id="contact" class="relative overflow-hidden  text-white-300 border-t border-slate-800">
+
+    <!-- Background Blur -->
+    <div class="absolute -top-20 -left-20 w-72 h-72 bg-violet-600/20 blur-[120px] rounded-full"></div>
+    <div class="absolute -bottom-20 -right-20 w-72 h-72 bg-cyan-500/20 blur-[120px] rounded-full"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 py-16">
+
+      <!-- Top Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
+
+        <!-- Logo -->
+        <div class="lg:col-span-2">
+
+          <h2 class="text-4xl font-bitcount bg-gradient-to-r from-violet-500 to-cyan-400 bg-clip-text text-transparent">
+
+            ⚽ TransferHub
+
+          </h2>
+
+          <p class="mt-5 leading-8 text-gray-400 max-w-md">
+            Buy, Sell & Discover Football Players.
+            Explore world-class football clubs, player transfers,
+            transfer values and latest football news.
+          </p>
+
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+
+          <h3 class="text-white font-semibold text-xl mb-5">
+            Quick Links
+          </h3>
+
+          <ul class="space-y-4">
+
+            <li>
+              <a href="#home"
+                class="relative inline-block hover:text-violet-400 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-violet-500 after:transition-all after:duration-300 hover:after:w-full">
+                Home
+              </a>
+            </li>
+
+            <li>
+              <a href="#clubs"
+                class="relative inline-block hover:text-violet-400 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-violet-500 after:transition-all after:duration-300 hover:after:w-full">
+                Clubs
+              </a>
+            </li>
+
+            <li>
+              <a href="#news"
+                class="relative inline-block hover:text-violet-400 transition duration-300 after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-violet-500 after:transition-all after:duration-300 hover:after:w-full">
+                News
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+        <!-- Players -->
+        <div>
+
+          <h3 class="text-white font-semibold text-xl mb-5">
+            Players
+          </h3>
+
+          <ul class="space-y-4">
+
+            <li><a href="#TOP"
+                class="hover:text-violet-400 transition hover:translate-x-2 inline-block duration-300">Top
+                Players</a></li>
+
+            <li><a href="#"
+                class="hover:text-violet-400 transition hover:translate-x-2 inline-block duration-300">Transfers</a>
+            </li>
+
+            <li><a href="#"
+                class="hover:text-violet-400 transition hover:translate-x-2 inline-block duration-300">Market</a></li>
+
+          </ul>
+
+        </div>
+
+        <!-- Support -->
+        <div>
+
+          <h3 class="text-white font-semibold text-xl mb-5">
+            Support
+          </h3>
+
+          <ul class="space-y-4">
+
+            <li><a href="#"
+                class="hover:text-violet-400 transition hover:translate-x-2 inline-block duration-300">Contact</a></li>
+
+            <li><a href="#"
+                class="hover:text-violet-400 transition hover:translate-x-2 inline-block duration-300">FAQ</a></li>
+
+            <li><a href="#"
+                class="hover:text-violet-400 transition hover:translate-x-2 inline-block duration-300">Email</a></li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+      <!-- Divider -->
+      <div class="border-t border-slate-800 my-10"></div>
+
+      <!-- Bottom -->
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+
+        <p class="text-gray-500 text-center md:text-left">
+          © 2026
+          <span class="text-violet-400 font-bitcount">
+            TransferHub
+          </span>
+          . All Rights Reserved.
+        </p>
+
+        <!-- Social -->
+        <div class="flex items-center gap-5">
+
+          <a href="#"
+            class="w-12 h-12 rounded-full border border-slate-700 flex items-center justify-center hover:bg-violet-600 hover:border-violet-500 hover:-translate-y-2 hover:scale-110 transition-all duration-300">
+
+            <i class="fab fa-facebook-f"></i>
+
+          </a>
+
+          <a href="#"
+            class="w-12 h-12 rounded-full border border-slate-700 flex items-center justify-center hover:bg-pink-600 hover:border-pink-500 hover:-translate-y-2 hover:scale-110 transition-all duration-300">
+
+            <i class="fab fa-instagram"></i>
+
+          </a>
+
+          <a href="#"
+            class="w-12 h-12 rounded-full border border-slate-700 flex items-center justify-center hover:bg-sky-500 hover:border-sky-500 hover:-translate-y-2 hover:scale-110 transition-all duration-300">
+
+            <i class="fab fa-x-twitter"></i>
+
+          </a>
+
+          <a href="#"
+            class="w-12 h-12 rounded-full border border-slate-700 flex items-center justify-center hover:bg-red-600 hover:border-red-500 hover:-translate-y-2 hover:scale-110 transition-all duration-300">
+
+            <i class="fab fa-youtube"></i>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+
+
+
+
+
+
+
+  <script>
+    const toggle = document.getElementById("theme-toggle");
+
+    toggle.addEventListener("change", () => {
+      document.documentElement.setAttribute(
+        "data-theme",
+        toggle.checked ? "dark" : "light"
+      );
+    });
+  </script>
+</body>
+
+</html>

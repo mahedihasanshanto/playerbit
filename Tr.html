@@ -34,359 +34,366 @@
     href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Playwrite+GB+S:wght@100..400&family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Griffy&display=swap"
     rel="stylesheet">
 </head>
-<body  class="bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900">
-<div class="min-h-screen">
 
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+<body class="bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900">
+  <div class="min-h-screen">
 
-    <!-- Header -->
-    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
 
-      <h2 class="text-2xl sm:text-3xl font-griffy text-white">
-        Tr Market 👋
-      </h2>
+      <!-- Header -->
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
 
-      <input
-        type="text"
-        placeholder="Search..."
-        class="w-full sm:w-72 md:w-80 px-4 py-2.5 rounded-lg border border-slate-600 bg-slate-800 text-white placeholder-gray-400 outline-none focus:ring-2 focus:ring-cyan-500">
-    </div>
+        <h2 class="text-2xl sm:text-3xl font-griffy text-white">
+          Tr Market 👋
+        </h2>
 
-    <!-- Stats -->
-    <div class="mb-8">
+        <input type="text" placeholder="Search..."
+          class="w-full sm:w-72 md:w-80 px-4 py-2.5 rounded-lg border border-slate-600 bg-slate-800 text-white placeholder-gray-400 outline-none focus:ring-2 focus:ring-cyan-500">
+      </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- Stats -->
+      <div class="mb-8">
 
-        <!-- Card -->
-        <div class="bg-slate-800/40 rounded-xl p-5 flex items-center gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 
-          <img src="players/download (6).jpeg"
-            class="w-12 h-12 rounded-full object-cover">
+          <!-- Card -->
+          <div class="bg-slate-800/40 rounded-xl p-5 flex items-center gap-4">
 
-          <div>
-            <p class="text-gray-400 text-sm">Total Players</p>
-            <h3 class="text-2xl font-bold text-white">5,423</h3>
-            <p class="text-green-400 text-sm">↑ 16% this month</p>
+            <img src="players/download (6).jpeg" class="w-12 h-12 rounded-full object-cover">
+
+            <div>
+              <p class="text-gray-400 text-sm">Total Players</p>
+              <h3 class="text-2xl font-bold text-white">5,423</h3>
+              <p class="text-green-400 text-sm">↑ 16% this month</p>
+            </div>
+
           </div>
 
-        </div>
+          <!-- Card -->
+          <div class="bg-slate-800/40 rounded-xl p-5 flex items-center gap-4">
 
-        <!-- Card -->
-        <div class="bg-slate-800/40 rounded-xl p-5 flex items-center gap-4">
+            <img src="players/download (4).jpeg" class="w-12 h-12 rounded-full object-cover">
 
-          <img src="players/download (4).jpeg"
-            class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <p class="text-gray-400 text-sm">Members</p>
+              <h3 class="text-2xl font-bold text-white">1,893</h3>
+              <p class="text-red-400 text-sm">↓ 1% this month</p>
+            </div>
 
-          <div>
-            <p class="text-gray-400 text-sm">Members</p>
-            <h3 class="text-2xl font-bold text-white">1,893</h3>
-            <p class="text-red-400 text-sm">↓ 1% this month</p>
           </div>
 
-        </div>
+          <!-- Card -->
+          <div class="bg-slate-800/40 rounded-xl p-5 flex items-center gap-4">
 
-        <!-- Card -->
-        <div class="bg-slate-800/40 rounded-xl p-5 flex items-center gap-4">
+            <img src="players/download (1).jpeg" class="w-12 h-12 rounded-full object-cover">
 
-          <img src="players/download (1).jpeg"
-            class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <p class="text-gray-400 text-sm">Active Now</p>
+              <h3 class="text-2xl font-bold text-white">189</h3>
+            </div>
 
-          <div>
-            <p class="text-gray-400 text-sm">Active Now</p>
-            <h3 class="text-2xl font-bold text-white">189</h3>
           </div>
 
         </div>
 
       </div>
 
-    </div>
-
-    <!-- Table -->
-    <div class="bg-slate-800/40 rounded-xl p-4 sm:p-6 shadow-lg">
-
-      <h3 class="text-xl sm:text-2xl font-griffy text-white mb-5">
-        All Customers
-      </h3>
-
-      <div class="overflow-x-auto">
-
-        <table class="w-full min-w-[850px] text-sm">
-
-          <thead class="border-b border-slate-700">
-
-            <tr class="text-left text-gray-300">
-
-              <th class="py-3 px-3">Customer</th>
-              <th class="px-3">Company</th>
-              <th class="px-3">Phone</th>
-              <th class="px-3">Email</th>
-              <th class="px-3">Country</th>
-              <th class="px-3">Status</th>
-
-            </tr>
-
-          </thead>
-
-          <tbody>
-
-            <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr>
-<tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr>
-            <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr>
-            <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr>
-            <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr>
-            <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr><tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr><tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr><tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr><tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr><tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr><tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr><tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr><tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr><tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr><tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr><tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
-
-              <td class="py-4 px-3">Shanto Cooper</td>
-              <td class="px-3">Microsoft</td>
-              <td class="px-3">(225) 555-0118</td>
-              <td class="px-3">hasan@microsoft.com</td>
-              <td class="px-3">United States</td>
-
-              <td class="px-3">
-                <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
-                  Active
-                </span>
-              </td>
-
-            </tr>
-            
-
-          </tbody>
-
-        </table>
+      <!-- Table -->
+      <div class="bg-slate-800/40 rounded-xl p-4 sm:p-6 shadow-lg">
+
+        <h3 class="text-xl sm:text-2xl font-griffy text-white mb-5">
+          All Customers
+        </h3>
+
+        <div class="overflow-x-auto">
+
+          <table class="w-full min-w-[850px] text-sm">
+
+            <thead class="border-b border-slate-700">
+
+              <tr class="text-left text-gray-300">
+
+                <th class="py-3 px-3">Customer</th>
+                <th class="px-3">Company</th>
+                <th class="px-3">Phone</th>
+                <th class="px-3">Email</th>
+                <th class="px-3">Country</th>
+                <th class="px-3">Status</th>
+
+              </tr>
+
+            </thead>
+
+            <tbody>
+
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+              <tr class="border-b border-slate-700 text-white hover:bg-slate-700/40 transition">
+
+                <td class="py-4 px-3">Shanto Cooper</td>
+                <td class="px-3">Microsoft</td>
+                <td class="px-3">(225) 555-0118</td>
+                <td class="px-3">hasan@microsoft.com</td>
+                <td class="px-3">United States</td>
+
+                <td class="px-3">
+                  <span class="px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs">
+                    Active
+                  </span>
+                </td>
+
+              </tr>
+
+
+            </tbody>
+
+          </table>
+
+        </div>
 
       </div>
 
-    </div>
+    </main>
 
-  </main>
-
-</div>
+  </div>
 
 
 </body>
